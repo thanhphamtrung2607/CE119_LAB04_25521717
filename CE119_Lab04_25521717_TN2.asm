@@ -78,7 +78,7 @@ multu_sw:
         li    $t2, 32               # $t2 = 32 vong lap
 mu_loop:
         andi  $t3, $a1, 1           # kiem tra b[0]
-        beq   $t3, $zero, mu_shift  # neu b[0] == 0, gi? nguyen tich
+        beq   $t3, $zero, mu_shift  # neu b[0] == 0, giu nguyen tich
         addu  $v0, $v0, $t0         # tich_lo += SBN_lo
         sltu  $t3, $v0, $t0         # $t3 = bit nho C tu nua thap 
         addu  $v1, $v1, $t1         # tich_hi += SBN_hi
