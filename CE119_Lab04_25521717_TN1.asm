@@ -1,6 +1,6 @@
 
 .data
-# 5 cap (A,B) theo b?ng 5
+# 5 cap (A,B) theo bang 5
 pairs:      .word 0x7FFFFFFF, 0x00000001
             .word 0xFFFFFFFF, 0x00000001
             .word 0x80000000, 0x80000000
